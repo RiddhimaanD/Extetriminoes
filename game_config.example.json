@@ -1,0 +1,315 @@
+{
+  "version": 1,
+  "board": {
+    "width": 10,
+    "height": 20
+  },
+  "spawn_position": null,
+  "gravity_interval_ms": 500,
+  "line_clear_points": 100,
+  "seed": 42,
+  "pieces": {
+    "extetromino_1": {
+      "type": "extetromino_1",
+      "weight": 1
+    },
+    "extetromino_2": {
+      "type": "extetromino_2",
+      "weight": 1
+    },
+    "extetromino_3": {
+      "type": "extetromino_3",
+      "weight": 1
+    },
+    "extetromino_4": {
+      "type": "extetromino_4",
+      "weight": 1
+    },
+    "extetromino_5": {
+      "type": "extetromino_5",
+      "weight": 1
+    },
+    "extetromino_6": {
+      "type": "extetromino_6",
+      "weight": 1
+    },
+    "extetromino_7": {
+      "type": "extetromino_7",
+      "weight": 1
+    },
+    "extetromino_8": {
+      "type": "extetromino_8",
+      "weight": 1
+    },
+    "extetromino_9": {
+      "type": "extetromino_9",
+      "weight": 1
+    },
+    "extetromino_10": {
+      "type": "extetromino_10",
+      "weight": 1
+    },
+    "extetromino_11": {
+      "type": "extetromino_11",
+      "weight": 1
+    },
+    "extetromino_12": {
+      "type": "extetromino_12",
+      "weight": 1
+    },
+    "extetromino_13": {
+      "type": "extetromino_13",
+      "weight": 1
+    },
+    "extetromino_14": {
+      "type": "extetromino_14",
+      "weight": 1
+    },
+    "extetromino_15": {
+      "type": "extetromino_15",
+      "weight": 1
+    },
+    "extetromino_16": {
+      "type": "extetromino_16",
+      "weight": 1
+    },
+    "extetromino_17": {
+      "type": "extetromino_17",
+      "weight": 1
+    },
+    "extetromino_18": {
+      "type": "extetromino_18",
+      "weight": 1
+    },
+    "extetromino_19": {
+      "type": "extetromino_19",
+      "weight": 1
+    },
+    "extetromino_20": {
+      "type": "extetromino_20",
+      "weight": 1
+    },
+    "extetromino_21": {
+      "type": "extetromino_21",
+      "weight": 1
+    },
+    "extetromino_22": {
+      "type": "extetromino_22",
+      "weight": 1
+    },
+    "extetromino_23": {
+      "type": "extetromino_23",
+      "weight": 1
+    },
+    "extetromino_24": {
+      "type": "extetromino_24",
+      "weight": 1
+    },
+    "extetromino_25": {
+      "type": "extetromino_25",
+      "weight": 1
+    },
+    "extetromino_26": {
+      "type": "extetromino_26",
+      "weight": 1
+    },
+    "extetromino_27": {
+      "type": "extetromino_27",
+      "weight": 1
+    },
+    "extetromino_28": {
+      "type": "extetromino_28",
+      "weight": 1
+    },
+    "extetromino_29": {
+      "type": "extetromino_29",
+      "weight": 1
+    },
+    "extetromino_30": {
+      "type": "extetromino_30",
+      "weight": 1
+    },
+    "extetromino_31": {
+      "type": "extetromino_31",
+      "weight": 1
+    },
+    "extetromino_32": {
+      "type": "extetromino_32",
+      "weight": 1
+    },
+    "extetromino_33": {
+      "type": "extetromino_33",
+      "weight": 1
+    },
+    "extetromino_34": {
+      "type": "extetromino_34",
+      "weight": 1
+    },
+    "extetromino_35": {
+      "type": "extetromino_35",
+      "weight": 1
+    },
+    "extetromino_36": {
+      "type": "extetromino_36",
+      "weight": 1
+    },
+    "extetromino_37": {
+      "type": "extetromino_37",
+      "weight": 1
+    },
+    "extetromino_38": {
+      "type": "extetromino_38",
+      "weight": 1
+    },
+    "extetromino_39": {
+      "type": "extetromino_39",
+      "weight": 1
+    },
+    "extetromino_40": {
+      "type": "extetromino_40",
+      "weight": 1
+    },
+    "extetromino_41": {
+      "type": "extetromino_41",
+      "weight": 1
+    },
+    "extetromino_42": {
+      "type": "extetromino_42",
+      "weight": 1
+    },
+    "extetromino_43": {
+      "type": "extetromino_43",
+      "weight": 1
+    },
+    "extetromino_44": {
+      "type": "extetromino_44",
+      "weight": 1
+    },
+    "extetromino_45": {
+      "type": "extetromino_45",
+      "weight": 1
+    },
+    "extetromino_46": {
+      "type": "extetromino_46",
+      "weight": 1
+    },
+    "extetromino_47": {
+      "type": "extetromino_47",
+      "weight": 1
+    },
+    "extetromino_48": {
+      "type": "extetromino_48",
+      "weight": 1
+    },
+    "extetromino_49": {
+      "type": "extetromino_49",
+      "weight": 1
+    },
+    "extetromino_50": {
+      "type": "extetromino_50",
+      "weight": 1
+    },
+    "extetromino_51": {
+      "type": "extetromino_51",
+      "weight": 1
+    },
+    "extetromino_52": {
+      "type": "extetromino_52",
+      "weight": 1
+    },
+    "extetromino_53": {
+      "type": "extetromino_53",
+      "weight": 1
+    },
+    "extetromino_54": {
+      "type": "extetromino_54",
+      "weight": 1
+    },
+    "extetromino_55": {
+      "type": "extetromino_55",
+      "weight": 1
+    },
+    "extetromino_56": {
+      "type": "extetromino_56",
+      "weight": 1
+    },
+    "extetromino_57": {
+      "type": "extetromino_57",
+      "weight": 1
+    },
+    "extetromino_58": {
+      "type": "extetromino_58",
+      "weight": 1
+    },
+    "extetromino_59": {
+      "type": "extetromino_59",
+      "weight": 1
+    },
+    "extetromino_60": {
+      "type": "extetromino_60",
+      "weight": 1
+    },
+    "extetromino_61": {
+      "type": "extetromino_61",
+      "weight": 1
+    },
+    "extetromino_62": {
+      "type": "extetromino_62",
+      "weight": 1
+    },
+    "extetromino_63": {
+      "type": "extetromino_63",
+      "weight": 1
+    },
+    "extetromino_64": {
+      "type": "extetromino_64",
+      "weight": 1
+    },
+    "extetromino_65": {
+      "type": "extetromino_65",
+      "weight": 1
+    },
+    "extetromino_66": {
+      "type": "extetromino_66",
+      "weight": 1
+    },
+    "extetromino_67": {
+      "type": "extetromino_67",
+      "weight": 1
+    },
+    "extetromino_68": {
+      "type": "extetromino_68",
+      "weight": 1
+    },
+    "extetromino_69": {
+      "type": "extetromino_69",
+      "weight": 1
+    },
+    "extetromino_70": {
+      "type": "extetromino_70",
+      "weight": 1
+    },
+    "extetromino_71": {
+      "type": "extetromino_71",
+      "weight": 1
+    },
+    "extetromino_72": {
+      "type": "extetromino_72",
+      "weight": 1
+    },
+    "extetromino_73": {
+      "type": "extetromino_73",
+      "weight": 1
+    }
+  },
+  "controls": {
+    "move_left": "Left",
+    "move_right": "Right",
+    "soft_drop": "Down",
+    "hard_drop": "Space",
+    "rotate_clockwise": "Up",
+    "rotate_counterclockwise": "Z",
+    "toggle_pause": "P",
+    "new_game": "N"
+  }
+}
